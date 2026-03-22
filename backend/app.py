@@ -15,7 +15,7 @@ import threading
 from pathlib import Path
 from security_utils import is_production_mode, is_strong_secret, is_strong_drawer_pass
 from memo_utils import get_yesterday_date_str, sanitize_content, extract_memo_from_file
-from store_utils import (
+from store_redis import (
     load_agents_state as _store_load_agents_state,
     save_agents_state as _store_save_agents_state,
     load_asset_positions as _store_load_asset_positions,
